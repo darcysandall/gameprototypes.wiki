@@ -1,6 +1,6 @@
 # Trello Workflow
 
-This steps should be taken whenever interactive with the Trello Production board for this project. It is ideal that the Trello board keeps up to date with the current status of the project so that all team members can know what tasks are being addressed.
+This steps should be taken whenever interacting with the Trello Production board for this project. It is ideal that the Trello board keeps up to date with the current status of the project so that all team members can know what tasks are being addressed.
 
 There are a number of lists in the Trello Board, this is what each of the lists mean:
 
